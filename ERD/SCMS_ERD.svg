@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" font-family="Arial, sans-serif" font-size="14">
+  <style>
+    .entity { fill:#dbeafe; stroke:#1e3a8a; stroke-width:2; }
+    .rel    { fill:#fde68a; stroke:#92400e; stroke-width:2; }
+    .attr   { fill:#dcfce7; stroke:#166534; stroke-width:1.5; }
+    .pk     { text-decoration: underline; font-weight:bold; }
+    .line   { stroke:#374151; stroke-width:1.5; fill:none; }
+    text    { text-anchor:middle; dominant-baseline:middle; }
+    .title  { font-size:22px; font-weight:bold; fill:#1e3a8a; }
+  </style>
+
+  <text x="700" y="30" class="title">SCMS — Entity Relationship Diagram</text>
+  <text x="700" y="55" font-size="13" fill="#555">Rectangles = Entities · Diamonds = Relationships · Ovals = Attributes</text>
+
+  <!-- ============== SUPPLIER ENTITY ============== -->
+  <rect class="entity" x="80"  y="380" width="180" height="70"/>
+  <text x="170" y="415" font-weight="bold">SUPPLIER</text>
+
+  <!-- Supplier attributes -->
+  <ellipse class="attr" cx="60"  cy="200" rx="60" ry="22"/>
+  <text x="60"  y="200" class="pk">supplierCode</text>
+  <line class="line" x1="80" y1="220" x2="130" y2="380"/>
+
+  <ellipse class="attr" cx="170" cy="170" rx="60" ry="22"/>
+  <text x="170" y="170">supplierName</text>
+  <line class="line" x1="170" y1="192" x2="170" y2="380"/>
+
+  <ellipse class="attr" cx="290" cy="200" rx="55" ry="22"/>
+  <text x="290" y="200">telephone</text>
+  <line class="line" x1="270" y1="220" x2="210" y2="380"/>
+
+  <ellipse class="attr" cx="60"  cy="540" rx="50" ry="22"/>
+  <text x="60"  y="540">address</text>
+  <line class="line" x1="100" y1="528" x2="135" y2="450"/>
+
+  <ellipse class="attr" cx="170" cy="570" rx="45" ry="22"/>
+  <text x="170" y="570">email</text>
+  <line class="line" x1="170" y1="548" x2="170" y2="450"/>
+
+  <!-- ============== MAKES RELATIONSHIP ============== -->
+  <polygon class="rel" points="430,415 510,375 590,415 510,455"/>
+  <text x="510" y="415" font-weight="bold">makes</text>
+  <line class="line" x1="260" y1="415" x2="430" y2="415"/>
+  <text x="290" y="405">1</text>
+  <text x="410" y="405">M</text>
+
+  <!-- ============== SHIPMENT ENTITY ============== -->
+  <rect class="entity" x="610" y="380" width="180" height="70"/>
+  <text x="700" y="415" font-weight="bold">SHIPMENT</text>
+  <line class="line" x1="590" y1="415" x2="610" y2="415"/>
+
+  <!-- Shipment attributes -->
+  <ellipse class="attr" cx="560" cy="220" rx="70" ry="22"/>
+  <text x="560" y="220" class="pk">shipmentNumber</text>
+  <line class="line" x1="585" y1="240" x2="650" y2="380"/>
+
+  <ellipse class="attr" cx="700" cy="180" rx="60" ry="22"/>
+  <text x="700" y="180">shipmentDate</text>
+  <line class="line" x1="700" y1="202" x2="700" y2="380"/>
+
+  <ellipse class="attr" cx="850" cy="220" rx="65" ry="22"/>
+  <text x="850" y="220">shipmentStatus</text>
+  <line class="line" x1="820" y1="240" x2="755" y2="380"/>
+
+  <ellipse class="attr" cx="610" cy="560" rx="55" ry="22"/>
+  <text x="610" y="560">destination</text>
+  <line class="line" x1="640" y1="540" x2="670" y2="450"/>
+
+  <!-- ============== HAS RELATIONSHIP ============== -->
+  <polygon class="rel" points="900,415 980,375 1060,415 980,455"/>
+  <text x="980" y="415" font-weight="bold">has</text>
+  <line class="line" x1="790" y1="415" x2="900" y2="415"/>
+  <text x="820" y="405">1</text>
+  <text x="880" y="405">M</text>
+
+  <!-- ============== DELIVERY ENTITY ============== -->
+  <rect class="entity" x="1080" y="380" width="180" height="70"/>
+  <text x="1170" y="415" font-weight="bold">DELIVERY</text>
+  <line class="line" x1="1060" y1="415" x2="1080" y2="415"/>
+
+  <!-- Delivery attributes -->
+  <ellipse class="attr" cx="1100" cy="220" rx="55" ry="22"/>
+  <text x="1100" y="220" class="pk">deliveryCode</text>
+  <line class="line" x1="1120" y1="240" x2="1140" y2="380"/>
+
+  <ellipse class="attr" cx="1240" cy="180" rx="55" ry="22"/>
+  <text x="1240" y="180">deliveryDate</text>
+  <line class="line" x1="1230" y1="200" x2="1190" y2="380"/>
+
+  <ellipse class="attr" cx="1340" cy="280" rx="60" ry="22"/>
+  <text x="1340" y="280">quantityDelivered</text>
+  <line class="line" x1="1300" y1="295" x2="1240" y2="380"/>
+
+  <ellipse class="attr" cx="1340" cy="540" rx="55" ry="22"/>
+  <text x="1340" y="540">deliveryStatus</text>
+  <line class="line" x1="1295" y1="525" x2="1230" y2="450"/>
+
+  <!-- Legend -->
+  <rect x="80" y="730" width="1240" height="140" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="100" y="755" text-anchor="start" font-weight="bold" fill="#1e3a8a">Legend &amp; Keys</text>
+  <rect class="entity" x="100" y="775" width="80" height="28"/>
+  <text x="140" y="789">Entity</text>
+  <polygon class="rel" points="240,789 300,770 360,789 300,808"/>
+  <text x="300" y="789">Relationship</text>
+  <ellipse class="attr" cx="450" cy="789" rx="50" ry="18"/>
+  <text x="450" y="789">Attribute</text>
+  <text x="540" y="789" text-anchor="start" class="pk">underlined = Primary Key</text>
+  <text x="100" y="835" text-anchor="start">PK: Supplier.supplierCode  ·  Shipment.shipmentNumber  ·  Delivery.deliveryCode</text>
+  <text x="100" y="858" text-anchor="start">FK: Shipment.supplierCode → Supplier.supplierCode   |   Delivery.shipmentNumber → Shipment.shipmentNumber</text>
+</svg>
